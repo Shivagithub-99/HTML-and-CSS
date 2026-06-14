@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+            background-color: black;
+        }
+
+        .container {
+            width: 100%;
+            position: relative;
+        }
+
+        #box-1 {
+            height: 650px;
+
+            background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/435e8bb8-7f1b-49cb-8da8-bff997124294/web/IN-en-20260511-TRIFECTA-perspective_ec39852e-0b48-4e8a-b415-dd8376cd83ce_large.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        #box-2 {
+            position: absolute;
+            top: 0;
+
+            width: 100%;
+            height: 650px;
+
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        .nav {
+            padding-top: 20px;
+            margin-bottom: 120px;
+        }
+
+        h1 {
+            color: #e50914;
+            display: inline-block;
+            margin-left: 120px;
+            margin-right: 58%;
+            font-size: 50px;
+        }
+
+        select {
+            width: 120px;
+            height: 38px;
+
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+
+            border-radius: 5px;
+            border: 1px solid white;
+
+            font-weight: bold;
+        }
+
+        button {
+            width: 85px;
+            height: 38px;
+
+            border: none;
+            border-radius: 5px;
+
+            background-color: #e50914;
+            color: white;
+
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .text-container {
+            text-align: center;
+        }
+
+        #txt-1 {
+            color: white;
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        #txt-2 {
+            color: white;
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+
+        #txt-3 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .input-container {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        input[type="email"] {
+            width: 380px;
+            height: 55px;
+
+            padding-left: 15px;
+
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+
+            border: 1px solid gray;
+            border-radius: 5px;
+
+            font-size: 16px;
+        }
+
+        #get-started {
+            width: 220px;
+            height: 55px;
+
+            margin-left: 8px;
+
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .curve {
+            width: 120%;
+            height: 90px;
+
+            margin-left: -10%;
+            margin-bottom: 30px;
+
+            border-top: 4px solid #ff0066;
+
+            border-radius: 80%;
+
+            background:
+                radial-gradient(ellipse at center top,
+                    rgba(0, 50, 255, 0.6),
+                    black 65%);
+        }
+
+
+        .heading {
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+
+            margin-left: 180px;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .carousel {
+            width: 75%;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .card {
+            position: relative;
+        }
+
+        .card img {
+            width: 180px;
+            height: 260px;
+
+            border-radius: 10px;
+        }
+
+        .rank {
+            position: absolute;
+
+            left: -30px;
+            bottom: -10px;
+
+            font-size: 110px;
+            font-weight: bold;
+
+            color: black;
+
+            -webkit-text-stroke: 2px rgba(255, 255, 255, 0.758);
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="box-1"></div>
+
+        <div id="box-2">
+
+            <div class="nav">
+
+                <h1>NETFLIX</h1>
+
+                <select>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>German</option>
+                </select>
+
+                <button>Sign In</button>
+
+            </div>
+
+            <div class="text-container">
+
+                <p id="txt-1">
+                    Unlimited movies,<br>
+                    TV shows and more
+                </p>
+
+                <p id="txt-2">
+                    Starts at ₹149. Cancel at any time.
+                </p>
+
+                <p id="txt-3">
+                    Ready to watch? Enter your email to create or restart your membership.
+                </p>
+
+            </div>
+
+            <div class="input-container">
+
+                <input type="email" placeholder="Email Address">
+
+                <button id="get-started">
+                    Get Started ›
+                </button>
+
+            </div>
+
+            <div class="curve"></div>
+
+            <div class="heading">
+                Trending Now
+            </div>
+
+            <div class="carousel">
+
+                <div class="card">
+                    <span class="rank">1</span>
+                    <img src="./aarya.jpg" alt="Aarya">
+                </div>
+
+                <div class="card">
+                    <span class="rank">2</span>
+                    <img src="./nannaku-prematho-poster.jpg" alt="">
+                </div>
+
+                <div class="card">
+                    <span class="rank">3</span>
+                    <img src="./Darling.jpg" alt="">
+                </div>
+
+                <div class="card">
+                    <span class="rank">4</span>
+                    <img src="./devara.avif" alt="">
+                </div>
+
+                <div class="card">
+                    <span class="rank">5</span>
+                    <img src="./dhammu.jpg" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

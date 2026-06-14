@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boxes Task</title>
+
+    <style>
+        body{
+            box-sizing: border-box;
+        }
+
+        .container{
+            position: relative;
+            border-radius: 5px;
+            background-color: rgb(216, 215, 215);
+            padding: 40px;
+            width: 500px;
+            margin: auto;
+        }
+
+        .box{
+            width: 150px;
+            height: 150px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            font-size: large;
+            color: rgba(255, 255, 255, 0.807);
+        }
+
+        #box-3{
+            position: relative;
+            background-color: rgb(78, 250, 78);
+            left: 230px;
+            bottom: -140px;
+        }
+
+        #box-2{
+            background-color: rgb(82, 82, 252);
+            position: relative;
+            left: 180px;
+            top: -60px;
+        }
+
+        #box-1{
+            background-color: rgb(250, 64, 64);
+            position: relative;
+            left: 130px;
+            top: -260px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div id="box-3" class="box">Box 3</div>
+        <div id="box-2" class="box">Box 2</div>
+        <div id="box-1" class="box">Box 1</div>
+    </div>
+</body>
+</html>

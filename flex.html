@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            box-sizing: border-box;
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .container {
+            display: flex;
+            height: 90vh;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .grid {
+            border: 1px solid;
+            height: 30vh;
+            width: 30%;
+            padding: 5px;
+            background-color: #24263B;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .mac-buttons {
+            display: flex;
+        }
+
+        .mac {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+
+        .red {
+            background-color: #FF5F57;
+        }
+
+        .yellow {
+            background-color: #FFBD2E;
+        }
+
+        .green {
+            background-color: #28CA42;
+        }
+
+        .search-bar {
+            width: 400px;
+            height: 12px;
+            background-color: #F2F2F2;
+            border-radius: 3px;
+            margin-left: 15px;
+        }
+
+        /* grid-1 */
+        .main-1 {
+            height: 85%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .top-1 {
+            display: flex;
+            height: 50%;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .bot-1 {
+            display: flex;
+            height: 50%;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .box {
+            width: 33.33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-2 */
+        .main-2 {
+            height: 85%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .left {
+            width: 65%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            row-gap: 5px;
+        }
+
+        .right {
+            width: 33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .top {
+            width: 100%;
+            height: 50%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            height: 50%;
+        }
+
+        .bottom-left {
+            width: 48%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bottom-right {
+            width: 48%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-3 */
+        .main-3 {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .top-3 {
+            width: 100%;
+            height: 23%;
+            /* border: 1px solid yellow; */
+        }
+
+        .mid-3 {
+            display: flex;
+            gap: 5px;
+            width: 100%;
+            height: 35%;
+        }
+
+        .midc1 {
+            width: 30%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .midc2 {
+            width: 70%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-3 {
+            width: 100%;
+            height: 23%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-4 */
+        .main-4 {
+            display: flex;
+            width: 100%;
+            height: 85%;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .top-4 {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 30%;
+            gap: 5px;
+
+        }
+
+        .topc41 {
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .topc42 {
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .mid-4 {
+            display: flex;
+            flex-direction: row;
+            gap: 5px;
+            width: 100%;
+            height: 47%;
+        }
+
+        .midc41 {
+            width: 30%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .midc42 {
+            width: 70%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-4 {
+            height: 20%;
+            width: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-5 */
+        .main-5 {
+            height: 85%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .top-5 {
+            display: flex;
+            height: 33.33%;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .mid-5 {
+            display: flex;
+            height: 33.33%;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .bot-5 {
+            display: flex;
+            height: 33.33%;
+            width: 100%;
+            gap: 5px;
+        }
+
+        .box {
+            width: 33.33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-6 */
+        .main-6 {
+            height: 85%;
+            width: 100%;
+            /* border: 1px solid yellow; */
+            display: flex;
+            gap: 5px;
+        }
+
+        .right-6 {
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            height: 100%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .left-6 {
+            width: 20%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            /* border: 1px solid yellow; */
+        }
+
+        .top-6 {
+            width: 100%;
+            height: 30%;
+            /* border: 1px solid yellow; */
+            display: flex;
+            gap: 5px;
+        }
+
+        .top61 {
+            width: 67%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .top62 {
+            width: 33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid-61 {
+            display: flex;
+            width: 100%;
+            height: 30%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid611 {
+            width: 33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid612 {
+            width: 33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid613 {
+            width: 33%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid-62 {
+            display: flex;
+            height: 60%;
+            width: 100%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid-left {
+            width: 66%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imid-right {
+            display: flex;
+            flex-direction: column;
+            width: 32%;
+            height: 100%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .imidr1 {
+            width: 100%;
+            height: 47.5%;
+            /* border: 1px solid yellow; */
+        }
+
+        .imidr2 {
+            width: 100%;
+            height: 47.5%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-6 {
+            width: 100%;
+            height: 33%;
+            /* border: 1px solid yellow; */
+        }
+
+        .left-6 {
+            display: flex;
+            flex-direction: column;
+            width: 20%;
+            height: 100%;
+            gap: 38px;
+            /* border: 1px solid yellow; */
+        }
+
+        .left61 {
+            width: 100%;
+            height: 30%;
+            /* border: 1px solid yellow; */
+        }
+
+        .left62 {
+            width: 100%;
+            height: 30%;
+            /* border: 1px solid yellow; */
+        }
+
+        .left63 {
+            width: 100%;
+            height: 33%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-7 */
+        .main-7 {
+            height: 85%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .top-7 {
+            width: 100%;
+            height: 20%;
+            display: flex;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .top71 {
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .top72 {
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-7 {
+            width: 100%;
+            height: 80%;
+            display: flex;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot71 {
+            width: 52%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot72 {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding: 5px;
+            width: 50%;
+            height: 94%;
+            /* border: 1px solid yellow; */
+        }
+
+        .mindiv {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            width: 100%;
+            height: 100%;
+            /* border: 1px solid white; */
+        }
+
+        .bot72top {
+            width: 99%;
+            height: 45%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot72bot {
+            display: flex;
+            gap: 5px;
+            width: 100%;
+            height: 48%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot72botr {
+            height: 98%;
+            width: 50%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot72botl {
+            height: 98%;
+            width: 50%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* gird-8 */
+        .main-8{
+            height: 85%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .top-8{
+            width: 100%;
+            height: 30%;
+            display: flex;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .box-8{
+            width: 20%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .mid-8{
+            display: flex;
+            width: 100%;
+            height: 30%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .boxm3{
+            width: 62%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-8{
+            width: 100%;
+            height: 35%;
+            /* border: 1px solid yellow; */
+        }
+
+        /* grid-9 */
+        .main-9{
+            height: 85%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .top-9{
+            width: 100%;
+            height: 30%;
+            /* border: 1px solid yellow; */
+        }
+
+        .bot-9{
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 70%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .left-9{
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .right-9{
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            height: 100%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .rtop-9{
+            width: 100%;
+            height: 50%;
+            /* border: 1px solid yellow; */
+        }
+
+        .rbot-9{
+            display: flex;
+            width: 100%;
+            height: 50%;
+            gap: 5px;
+            /* border: 1px solid yellow; */
+        }
+
+        .rbot91{
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+        .rbot92{
+            width: 50%;
+            height: 100%;
+            /* border: 1px solid yellow; */
+        }
+
+
+.topc1 { background: #F26B5B; }
+.topc2 { background: #F58B63; }
+.topc3 { background: #F4A261; }
+
+.botc1 { background: #0FA88C; }
+.botc2 { background: #2BB9A6; }
+.botc3 { background: #45CDBB; }
+
+
+.top { background: #F45D56; }
+
+.bottom-left {
+    background: #0FA88C;
+}
+
+.bottom-right {
+    background: #2BB9A6;
+}
+
+.right {
+    background: #F4A261;
+}
+
+
+.top-3 {
+    background: #F4A261;
+}
+
+.midc1 {
+    background: #0FA88C;
+}
+
+.midc2 {
+    background: #F45D56;
+}
+
+.bot-3 {
+    background: #2BB9A6;
+}
+
+
+.topc41 {
+    background: #F58B63;
+}
+
+.topc42 {
+    background: #F45D56;
+}
+
+.midc41 {
+    background: #0FA88C;
+}
+
+.midc42 {
+    background: #2BB9A6;
+}
+
+.bot-4 {
+    background: #F4A261;
+}
+
+
+
+.topc51 {
+    background: #0FA88C;
+}
+
+.topc52 {
+    background: #F58B63;
+}
+
+.topc53 {
+    background: #2BB9A6;
+}
+
+.topc54 {
+    background: #F45D56;
+}
+
+.topc55 {
+    background: #45CDBB;
+}
+
+.topc56 {
+    background: #F58B63;
+}
+
+
+.midc51 {
+    background: #F4A261;
+}
+
+.midc52 {
+    background: #0FA88C;
+}
+
+.midc53 {
+    background: #F58B63;
+}
+
+.midc54 {
+    background: #2BB9A6;
+}
+
+.midc55 {
+    background: #F4A261;
+}
+
+.midc56 {
+    background: #F45D56;
+}
+
+
+.botc51 {
+    background: #0FA88C;
+}
+
+.botc52 {
+    background: #F45D56;
+}
+
+.botc53 {
+    background: #45CDBB;
+}
+
+.botc54 {
+    background: #F58B63;
+}
+
+.botc55 {
+    background: #0FA88C;
+}
+
+.botc56 {
+    background: #45CDBB;
+}
+
+
+
+.left61 {
+    background: #4D7CF3;
+}
+
+.left62 {
+    background: #6892F7;
+}
+
+.left63 {
+    background: #5678D6;
+}
+
+.top61 {
+    background: #0FA88C;
+}
+
+.top62 {
+    background: #45CDBB;
+}
+
+.imid611 {
+    background: #F4A261;
+}
+
+.imid612 {
+    background: #F7A76C;
+}
+
+.imid613 {
+    background: #F58B63;
+}
+
+.imid-left {
+    background: #7566D8;
+}
+
+.imidr1 {
+    background: #8A7BE8;
+}
+
+.imidr2 {
+    background: #A59AF2;
+}
+
+.bot-6 {
+    background: #F45D56;
+}
+
+
+
+.top71 {
+    background: #0FA88C;
+}
+
+.top72 {
+    background: #2BB9A6;
+}
+
+.bot71 {
+    background: #45CDBB;
+}
+
+.bot72 {
+    background: #22b6e8;
+}
+
+.bot72top {
+    background: #7566D8;
+}
+
+.bot72botr {
+    background: #F4A261;
+}
+
+.bot72botl {
+    background: #F58B63;
+}
+
+
+
+#bid81 {
+    background: #F26B5B;
+}
+
+#bid82 {
+    background: #F58B63;
+}
+
+#bid83 {
+    background: #F4A261;
+}
+
+#bid84 {
+    background: #0FA88C;
+}
+
+#bid85 {
+    background: #2BB9A6;
+}
+
+#bidm8 {
+    background: #45CDBB;
+}
+
+#bidm3 {
+    background: #7566D8;
+}
+
+.bot-8 {
+    background: #F58B63;
+}
+
+
+
+.top-9 {
+    background: #F4A261;
+}
+
+.left-9 {
+    background: #0FA88C;
+}
+
+.rtop-9 {
+    background: #45CDBB;
+}
+
+.rbot91 {
+    background: #F45D56;
+}
+
+.rbot92 {
+    background: #F4A261;
+}
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-1">
+                <div class="top-1">
+                    <div class="box topc1"></div>
+                    <div class="box topc2"></div>
+                    <div class="box topc3"></div>
+                </div>
+                <div class="bot-1">
+                    <div class="box botc1"></div>
+                    <div class="box botc2"></div>
+                    <div class="box botc3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-2">
+                <div class="left">
+                    <div class="top"></div>
+                    <div class="bottom">
+                        <div class="bottom-left"></div>
+                        <div class="bottom-right"></div>
+                    </div>
+                </div>
+                <div class="right"></div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-3">
+                <div class="top-3"></div>
+                <div class="mid-3">
+                    <div class="midc1"></div>
+                    <div class="midc2"></div>
+                </div>
+                <div class="bot-3"></div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-4">
+                <div class="top-4">
+                    <div class="topc41"></div>
+                    <div class="topc42"></div>
+                </div>
+
+                <div class="mid-4">
+                    <div class="midc41"></div>
+                    <div class="midc42"></div>
+                </div>
+
+                <div class="bot-4"></div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-5">
+                <div class="top-5">
+                    <div class="box topc51"></div>
+                    <div class="box topc52"></div>
+                    <div class="box topc53"></div>
+                    <div class="box topc54"></div>
+                    <div class="box topc55"></div>
+                    <div class="box topc56"></div>
+                </div>
+
+                <div class="mid-5">
+                    <div class="box midc51"></div>
+                    <div class="box midc52"></div>
+                    <div class="box midc53"></div>
+                    <div class="box midc54"></div>
+                    <div class="box midc55"></div>
+                    <div class="box midc56"></div>
+                </div>
+
+                <div class="bot-5">
+                    <div class="box botc51"></div>
+                    <div class="box botc52"></div>
+                    <div class="box botc53"></div>
+                    <div class="box botc54"></div>
+                    <div class="box botc55"></div>
+                    <div class="box botc56"></div>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-6">
+                <div class="right-6">
+                    <div class="top-6">
+                        <div class="top61"></div>
+                        <div class="top62"></div>
+                    </div>
+                    <div class="imid-61">
+                        <div class="imid611"></div>
+                        <div class="imid612"></div>
+                        <div class="imid613"></div>
+                    </div>
+                    <div class="imid-62">
+                        <div class="imid-left"></div>
+                        <div class="imid-right">
+                            <div class="imidr1"></div>
+                            <div class="imidr2"></div>
+                        </div>
+                    </div>
+                    <div class="bot-6"></div>
+                </div>
+                <div class="left-6">
+                    <div class="left61"></div>
+                    <div class="left62"></div>
+                    <div class="left63"></div>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-7">
+                <div class="top-7">
+                    <div class="top71"></div>
+                    <div class="top72"></div>
+                </div>
+                <div class="bot-7">
+                    <div class="bot71"></div>
+                    <div class="bot72">
+                        <div class="bot72top"></div>
+                        <div class="bot72bot">
+                            <div class="bot72botr"></div>
+                            <div class="bot72botl"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-8">
+                <div class="top-8">
+                    <div class="box-8" id="bid81"></div>
+                    <div class="box-8" id="bid82"></div>
+                    <div class="box-8" id="bid83"></div>
+                    <div class="box-8" id="bid84"></div>
+                    <div class="box-8" id="bid85"></div>
+                </div>
+                <div class="mid-8">
+                    <div class="box-8" id="bidm8"></div>
+                    <div class="box-8" id="bidm8"></div>
+                    <div class="boxm3" id="bidm3"></div>
+                </div>
+                <div class="bot-8"></div>
+            </div>
+        </div>
+        <div class="grid">
+            <div class="header">
+
+                <div class="mac-buttons">
+                    <div class="mac red"></div>
+                    <div class="mac yellow"></div>
+                    <div class="mac green"></div>
+                </div>
+
+                <div class="search-bar"></div>
+
+            </div>
+            <div class="main-9">
+                <div class="top-9"></div>
+                <div class="bot-9">
+                    <div class="left-9"></div>
+                    <div class="right-9">
+                        <div class="rtop-9"></div>
+                        <div class="rbot-9">
+                            <div class="rbot91"></div>
+                            <div class="rbot92"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

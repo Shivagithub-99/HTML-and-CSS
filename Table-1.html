@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLE</title>
+
+    <style>
+        table{
+            border: blue 2.6px solid;
+            background-color: white;
+        }
+        td{
+            border: 1px solid blue;
+            padding: 3px;
+        }
+        th{
+            border: 1px solid blue;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(223, 243, 250);">
+    <center>
+        <p><b>Advanced HTML Table Example</b></p>
+    </center>
+    <table height="auto" width="100%">
+        <caption style="color: red; font-weight: bold;">Employee Information Table</caption>
+        <thead style="background-color: rgb(221, 233, 244);">
+           <tr>
+                <th rowspan=2>Name</th>
+                <th colspan="2">Details</th>
+                <th rowspan=2>Age</th>
+                <th rowspan="2">Country</th>
+            </tr>
+            <tr>
+                <th style="background-color: rgb(210, 236, 247);">Position</th>
+                <th style="background-color: rgb(210, 236, 247);">Department</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="color:blue">John</td>
+                <td>Manager</td>
+                <td>Sales</td>
+                <td>35</td>
+                <td style="text-decoration: underline;">USA</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2"><b>Maria</b></td>
+                <td>Developer</td>
+                <td>IT</td>
+                <td rowspan=2>28</td>
+                <td rowspan=2>Canada</td>
+            </tr>
+
+            <tr>
+                <td>Team Lead</td>
+                <td>IT</td>
+            </tr>
+
+            <tr>
+                <td>Alex</td>
+                <td colspan=2 align="center" style="background-color: beige;">Support Team</td>
+                <td>29</td>
+                <td>UK</td>
+            </tr>
+
+            <tr>
+                <td>Sophie</td>
+                <td>Intern</td>
+                <td>HR</td>
+                <td>22</td>
+                <td>Australia</td>
+            </tr>
+        </table>
+    </table>
+</body>
+</html>

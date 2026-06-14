@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loader Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f4f7fc;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .loaders {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .box-1 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-8px);
+        }
+
+        .box h3 {
+            margin-bottom: 40px;
+        }
+
+        /* 1 */
+
+        .chat-bubble-loader {
+            display: flex;
+
+            background-color: rgba(163, 176, 251, 0.604);
+            border-top-left-radius: 50%;
+            border-top-right-radius: 50%;
+            border-bottom-right-radius: 50%;
+            border: 3px solid dodgerblue;
+        }
+
+        .typing-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #2563eb;
+            animation: typing 0.8s infinite ease-in-out;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+        .typing-dot:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        .typing-dot:nth-child(3) {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes typing {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* 2 */
+
+        .box-2 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.3s;
+        }
+
+        .bracket-loader {
+            font-size: 70px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .bracket-loader span {
+            display: inline-block;
+            animation: pulseText 0.5s infinite alternate;
+        }
+
+        .bracket-loader span:nth-child(2) {
+            animation-delay: 0.3s;
+        }
+
+        @keyframes pulseText {
+
+            from {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            to {
+                transform: scale(0.7);
+                opacity: 0.5;
+            }
+
+        }
+
+        /* 3 */
+
+        .box-3 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .music {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            height: 100px;
+        }
+
+        .music span {
+            width: 8px;
+            height: 30px;
+            background: #f90808;
+            border-radius: 15px;
+
+            transform-origin: center;
+            animation: musicLoader 1s infinite ease-in-out;
+        }
+
+        .music span:nth-child(2) {
+            animation-delay: 0.1s;
+            background: yellow;
+        }
+
+        .music span:nth-child(3) {
+            animation-delay: 0.2s;
+            background: green;
+        }
+
+        .music span:nth-child(4) {
+            animation-delay: 0.3s;
+            background: rgb(255, 0, 230);
+        }
+
+        .music span:nth-child(5) {
+            animation-delay: 0.4s;
+            background: rgb(1, 255, 183);
+        }
+
+        .music span:nth-child(6) {
+            animation-delay: 0.4s;
+            background: rgb(1, 255, 183);
+        }
+
+        .music span:nth-child(7) {
+            animation-delay: 0.3s;
+            background: rgb(255, 0, 230);
+        }
+
+        .music span:nth-child(8) {
+            animation-delay: 0.2s;
+            background: green;
+        }
+
+        .music span:nth-child(9) {
+            animation-delay: 0.1s;
+            background: yellow;
+        }
+
+        @keyframes musicLoader {
+
+            0%,
+            100% {
+                transform: scaleY(0.1);
+            }
+
+            50% {
+                transform: scaleY(2);
+            }
+        }
+
+        /* 4 */
+        .box-4 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.3s;
+        }
+
+        .three-dots {
+            display: flex;
+            gap: 10px;
+        }
+
+        .three-dots span {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #2563eb;
+            display: flex;
+            animation: dotLoader 0.9s infinite ease-in-out;
+        }
+
+        .three-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .three-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes dotLoader {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* 5 */
+        .box-5 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.3s;
+        }
+
+        .omnitrix-loader {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .omnitrix {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 4px solid #00ff66;
+            overflow: hidden;
+
+            position: relative;
+
+            animation: spin 1.5s linear infinite;
+        }
+
+        .part {
+            position: absolute;
+            width: 50%;
+            height: 50%;
+        }
+
+        .p1 {
+            top: 0;
+            left: 0;
+            background: white;
+        }
+
+        .p2 {
+            top: 0;
+            right: 0;
+            background: #00e64d;
+        }
+
+        .p3 {
+            bottom: 0;
+            left: 0;
+            background: #00e64d;
+        }
+
+        .p4 {
+            bottom: 0;
+            right: 0;
+            background: white;
+        }
+
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* 6 */
+        .box-6 {
+            min-width: 200px;
+            height: 360px;
+
+            background: rgb(255, 255, 255);
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            transition: 0.3s;
+        }
+
+        .Hacker-loader{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .Hacker-loader p{
+            font-size: x-large;
+            font-weight: bolder;
+            animation: hack-loader 0.5s infinite ease-in-out;
+        }
+
+        @keyframes hack-loader{
+            0%, 100%{
+                transform: skew(30deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Loader Showcase</h1>
+
+    <div class="loaders">
+
+        <div class="box-1">
+            <h3>Message Loader</h3>
+
+            <div class="chat-bubble-loader">
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            </div>
+        </div>
+
+        <div class="box-2">
+            <h3>Code Loader</h3>
+
+            <div class="bracket-loader">
+                <span>{</span>
+                <span>}</span>
+            </div>
+        </div>
+
+        <div class="box-3">
+            <h3>Music Loader</h3>
+
+            <div class="music">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="box-4">
+            <h3>3-Dots Loader</h3>
+
+            <div class="three-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="box-5">
+            <h3>Ben-10 Loader</h3>
+
+            <div class="omnitrix-loader">
+                <div class="omnitrix">
+                    <span class="part p1"></span>
+                    <span class="part p2"></span>
+                    <span class="part p3"></span>
+                    <span class="part p4"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="box-6">
+            <h3>Hacker Loader</h3>
+
+            <div class="Hacker-loader">
+                <p>Loading</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

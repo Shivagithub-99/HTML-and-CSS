@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 200px;
+            height: 200px;
+            margin: auto;
+            margin-top: 200px;
+            background-color: red;
+            transition-property: height, width, box-shadow, border-radius;
+            transition-duration: 0.2s;
+            transition-delay: 0.5s;
+            transition-timing-function: ease-in;
+            align-content: center;
+            text-align: center;
+            font-size: larger;
+            font-weight: bolder;
+            color: white;
+        }
+
+        .box:hover{
+            height: 300px;
+            width: 300px;
+            box-shadow: 0px 0px 50px black;
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">1</div>
+</body>
+</html>

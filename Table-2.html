@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLE--2</title>
+
+    <style>
+        p{
+            color: rgb(234, 42, 42);
+            text-align: center;
+            font-size: 15px;
+            font-weight: bold;
+            margin-top: 0;
+        }
+        table{
+            border: green 2.6px solid;
+            background-color: white;
+        }
+        td{
+            border: 1px solid green;
+            padding: 3px;
+        }
+        th{
+            border: 1px solid green;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(253, 253, 240);">
+    <p style="color: green; text-align: center; font-size: 18px;"><b>Styled Legacy HTML Table</b></p>
+    <table height="auto" width="100%">
+        <thead style="background-color: rgb(207, 250, 226)">
+           <tr>
+                <th rowspan=2>Employee</th>
+                <th colspan="2">Project Details</th>
+                <th rowspan=2>Duration</th>
+                <th rowspan="2">Status</th>
+            </tr>
+            <tr>
+                <th style="background-color: rgb(219, 245, 255)">Project Name</th>
+                <th style="background-color: rgb(219, 241, 251);">Role</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="color:blue">John</td>
+                <td>EventPro</td>
+                <td>Frontend Developer</td>
+                <td>3 Months</td>
+                <td style="text-decoration: underline;">Active</td>
+            </tr>
+
+            <tr>
+                <td rowspan="2"><b>Maria</b></td>
+                <td>EduConnect</td>
+                <td>Backend Developer</td>
+                <td rowspan=2>6 Months</td>
+                <td rowspan=2>Canada</td>
+            </tr>
+
+            <tr>
+                <td>Shop Ease</td>
+                <td>API Specialist</td>
+            </tr>
+
+            <tr>
+                <td>Alex</td>
+                <td colspan=2 align="center" style="background-color: beige;">Support & Maintenance</td>
+                <td>2 Months</td>
+                <td>Pending</td>
+            </tr>
+
+            <tr>
+                <td>Sophie</td>
+                <td>Health Track</td>
+                <td>UI Designer</td>
+                <td>4 Months</td>
+                <td>Active</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>Project Assignment Overview</p>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absolute & Relative Positions</title>
+
+    <style>
+        body{
+            box-sizing: border-box;
+        }
+
+        .container{
+            width: 500px;
+            margin: auto;
+            position: relative;
+            border-radius: 5px;
+            background-color: rgb(222, 222, 222);
+        }
+
+        .box{
+            height: 70px;
+            width: 100px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            color: rgb(47, 47, 47);
+        }
+
+        #box-1{
+            background-color: rgba(255, 0, 0, 0.755);
+        }
+
+        #box-2{
+            background-color: rgba(0, 128, 0, 0.832);
+            position: relative;
+            left: 400px;
+            top: -70px;
+        }
+
+        #box-3{
+            background-color: rgba(255, 255, 0, 0.811);
+            position: relative;
+            left: 200px;
+        }
+
+        #box-4{
+            background-color: rgba(0, 0, 255, 0.819);
+            position: relative;
+            left: 400px;
+            bottom: -70px;
+        }
+
+        #box-5{
+            background-color: rgba(128, 0, 128, 0.804);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="box-1" class="box">Red</div>
+        <div id="box-2" class="box">Green</div>
+        <div id="box-3" class="box">Yellow</div>
+        <div id="box-4" class="box">Blue</div>
+        <div id="box-5" class="box">Purple</div>
+    </div>
+</body>
+</html>
